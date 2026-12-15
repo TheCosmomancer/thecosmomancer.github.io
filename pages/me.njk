@@ -1,0 +1,78 @@
+{% extends "main.njk" %}
+
+{% block main %}
+    <a href="/" class="text-info"><- Go back</a>
+    <h1 class="text-5xl" style="font-family: 'JetBrainsMono';"><br>Hello, World!</h1>
+    <div class="text-2xl mr-auto ml-auto max-w-5xl" style="font-family: '';"><br>
+        I'm Farbod Khalili Khoshehmehr (known as Cosmomancer on the internet). I'm a CS student currently dipping my toes in different
+        waters trying to figure out what i like! I'm also a devoted NixOS cultist; and you can become one too! {#TODO#}
+    <br><br></div>
+    <h1 class="text-4xl" style="font-family: 'JetBrainsMono';">My Dev Tools</h1>
+    <div class="grid grid-cols-6 gap-8 m-8 mr-auto ml-auto max-w-3xl">
+        <a target="_blank" href="https://python.org/"><img src="/resources/icons/Python-Dark.svg" alt="Python"></a>
+        <a target="_blank" href="https://linux.org/"><img src="/resources/icons/Linux-Dark.svg" alt="Linux"></a>
+        <a target="_blank" href="https://nixos.org/"><img src="/resources/icons/Nix-Dark.svg" alt="Nix"></a>
+        <a target="_blank" href="https://djangoproject.com/"><img src="/resources/icons/Django.svg" alt="Django"></a>
+        <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="/resources/icons/HTML.svg" alt="HTML"></a>
+        <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="/resources/icons/CSS.svg" alt="CSS"></a>
+        <a target="_blank" href="https://tailwindcss.com/"><img src="/resources/icons/TailwindCSS-Dark.svg" alt="TailwindCSS"></a>
+        <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="/resources/icons/JavaScript.svg" alt="JavaScript"></a>
+        <a target="_blank" href="https://sqlite.org/"><img src="/resources/icons/SQLite.svg" alt="SQLite"></a>
+        <a target="_blank" href="https://rust-lang.org/"><img src="/resources/icons/Rust.svg" alt="Rust"></a>
+        <a target="_blank" href="https://isocpp.org/"><img src="/resources/icons/CPP.svg" alt="CPP"></a>
+        <a target="_blank" href="https://gnu.org/software/bash/"><img src="/resources/icons/Bash-Dark.svg" alt="Bash"></a>
+        <a target="_blank" href="https://docker.com/"><img src="/resources/icons/Docker.svg" alt="Docker"></a>
+        <a target="_blank" href="https://nginx.org/"><img src="/resources/icons/Nginx.svg" alt="Nginx"></a>
+        <a target="_blank" href="https://git-scm.com/"><img src="/resources/icons/Git.svg" alt="Git"></a>
+        <a target="_blank" href="https://github.com/"><img src="/resources/icons/Github-Dark.svg" alt="Github"></a>
+        <a target="_blank" href="https://latex-project.org/"><img src="/resources/icons/LaTeX-Dark.svg" alt="LaTeX"></a>
+        <a target="_blank" href="https://vscodium.com/"><img src="/resources/icons/VSCodium-Dark.svg" alt="VSCodium"></a>
+    </div>
+    <h1 class="text-4xl" style="font-family: 'JetBrainsMono';">My Daily Driver</h1>
+    <img src="/resources/images/fetch.svg" alt="fetch" class="w-3xl self-center m-8">
+    <h1 class="text-4xl" style="font-family: 'JetBrainsMono';">My Projects</h1>
+    <div class="grid grid-cols-2 gap-8 m-8 mr-auto ml-auto max-w-3xl">
+        <div class="card bg-base-100-70 w-96 shadow-sm">
+            <a href="https://github.com/TheCosmomancer/nixos">
+                <figure class="px-10 pt-10">
+                    <img
+                    src="/resources/images/nixos-card.jpg"
+                    alt="Shoes"
+                    class="rounded-xl" >
+                </figure>
+                <div class="card-body items-center text-center">
+                    <h2 class="card-title">NixOS</h2>
+                    <p>Configuration files for NixOS; A declarative, reproducible, and immutable Operating system (including home-manager, flakes, and more).</p>
+                </div>
+            </a>
+        </div>
+        <div class="card bg-base-100-70 w-96 shadow-sm">
+            <a href="https://github.com/TheCosmomancer/rmcm">
+                <figure class="px-10 pt-10">
+                    <img
+                    src="/resources/images/rmcm.jpg"
+                    alt="Shoes"
+                    class="rounded-xl" >
+                </figure>
+                <div class="card-body items-center text-center">
+                    <h2 class="card-title">rmcm</h2>
+                    <p>rmcm removes comments from code files. By utilizing Tree-sitter; it identifies comments without touching comment-like text inside strings.</p>
+                </div>
+            </a>
+        </div>
+        <div class="card bg-base-100-70 w-96 shadow-sm">
+            <a href="https://github.com/TheCosmomancer/aplTrk">
+                <figure class="px-10 pt-10">
+                    <img
+                    src="/resources/images/apltrk.jpg"
+                    alt="Shoes"
+                    class="rounded-xl" >
+                </figure>
+                <div class="card-body items-center text-center">
+                    <h2 class="card-title">Apply Tracker</h2>
+                    <p>A self-hosted collage and university application tracker built with Django and Tailwind. Features a todo list and a calendar for managing deadlines.</p>
+                </div>
+            </a>
+        </div>
+    </div>
+{% endblock %}

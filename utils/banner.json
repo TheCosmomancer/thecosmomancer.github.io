@@ -1,0 +1,17 @@
+{
+  "prompt": "cosmomancer@nixos:~$",
+  "lines": [
+    { "text": "    ⠀⠀⠀⠀⠀⠀⢼⣿⣄⠀⠀⠀⠹⣿⣷⡀⠀⣠⣿⡧⠀⠀⠀⠀⠀⠀   cosmomancer@nixos", "accent": true },
+    { "text": "    ⠀⠀⠀⠀⠀⠀⠈⢿⣿⣆⠀⠀⠀⠘⣿⣿⣴⣿⡿⠁⠀⠀⠀⠀⠀⠀     OS:        NixOS", "accent": true },
+    { "text": "    ⠀⠀⠀⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡜⢿⣿⣟⠀⠀⠀⢀⡄⠀⠀⠀     Host:          ThinkBook 14 G8 IAL", "accent": true },
+    { "text": "    ⠀⠀⠀⠉⠉⠉⠉⣩⣭⡭⠉⠉⠉⠉⠉⠈⢿⣿⣆⠀⢠⣿⣿⠂⠀⠀     CPU:           Intel Core Ultra 7 255H", "accent": true },
+    { "text": "    ⠀⠀⠀⠀⠀⠀⣼⣿⡟⠀⠀⠀⠀⠀⠀⠀⠀⢻⡟⣡⣿⣿⠃⠀⠀⠀   󰍛  GPU:           Intel Arc 140T GPU [Integrated]", "accent": true },
+    { "text": "    ⢸⣿⣿⣿⣿⣿⣿⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⣿⣿⣿⣿⣿⣿⡇     Memory:        16 GiB", "accent": true },
+    { "text": "    ⠀⠀⠀⢠⣿⣿⢋⣼⣧⠀⠀⠀⠀⠀⠀⠀⠀⣼⣿⡟⠀⠀⠀⠀⠀⠀     Shell:         Zsh", "accent": true },
+    { "text": "    ⠀⠀⠠⣿⣿⠃⠀⠹⣿⣷⡀⣀⣀⣀⣀⣀⣚⣛⣋⣀⣀⣀⣀⠀⠀⠀     Terminal:      Ghostty", "accent": true },
+    { "text": "    ⠀⠀⠀⠘⠁⠀⠀⠀⣽⣿⣷⡜⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃⠀⠀⠀     Desktop:       Hyprland (Wayland)", "accent": true },
+    { "text": "    ⠀⠀⠀⠀⠀⠀⢀⣾⣿⠟⣿⣿⡄⠀⠀⠀⠹⣿⣷⡀⠀⠀⠀⠀⠀⠀   󰔎  Theme:         Dark", "accent": true },
+    { "text": "    ⠀⠀⠀⠀⠀⠀⢺⣿⠋⠀⠈⢿⣿⣆⠀⠀⠀⠙⣿⡗⠀⠀⠀⠀⠀⠀   󰛖  Font:          JetBrains Mono Nerd Font", "accent": true },
+    { "text": ""}
+  ]
+}

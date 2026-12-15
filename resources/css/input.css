@@ -1,0 +1,86 @@
+@font-face {
+  font-family: "JetBrainsMono";
+  src: url('../fonts/JetBrainsMonoNerdFontPropo-Regular.woff2') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+    font-family: 'NeonCursive';
+    src: url('../fonts/neon-cursive.woff2') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'MoonFlower';
+    src: url('../fonts/Moon-Flower.woff2') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@import "tailwindcss";
+
+
+@source "../../pages/**";
+
+@source "../../pages/**/*.njk";
+
+@source not "./daisyui{,*}.mjs";
+
+@plugin "./daisyui.mjs"{
+   themes: VisualViolet --default;
+ }
+
+@plugin "./daisyui-theme.mjs"{
+  name: "VisualViolet";
+  default: true;
+  prefersdark: true;
+  color-scheme: "dark";
+  --color-info: oklch(0.541 0.146 259.2);
+  --color-error: oklch(0.541 0.146 47.2);
+  --color-accent: oklch(0.334 0.072 232.0);
+  --color-neutral: oklch(0.334 0.010 217.0);
+  --color-primary: oklch(0.461 0.058 217.0);
+  --color-success: oklch(0.541 0.146 153.6);
+  --color-warning: oklch(0.621 0.146 103.5);
+  --color-base-100: oklch(0.126 0.008 217.0);
+  --color-base-200: oklch(0.166 0.006 217.0);
+  --color-base-300: oklch(0.226 0.005 217.0);
+  --color-secondary: oklch(0.524 0.031 217.0);
+  --color-base-content: oklch(0.903 0.001 -11.4);
+  --color-info-content: oklch(0.163 0.012 -8.1);
+  --color-error-content: oklch(0.163 0.012 3.8);
+  --color-accent-content: oklch(0.919 0.006 -10.2);
+  --color-neutral-content: oklch(0.919 0.001 -11.4);
+  --color-primary-content: oklch(0.929 0.005 -11.4);
+  --color-success-content: oklch(0.163 0.012 12.3);
+  --color-warning-content: oklch(0.169 0.012 8.3);
+  --color-secondary-content: oklch(0.162 0.003 -11.4);
+  --font: "Inter", sans-serif;
+  --depth: 0;
+  --noise: 0;
+  --border: 1px;
+  --radius-box: 0.375rem;
+  --size-field: 0.26rem;
+  --radius-field: 0.25rem;
+  --size-selector: 0.22rem;
+  --radius-selector: 0.25rem;
+}
+.neon{
+        font-family: 'NeonCursive';
+        color: #ffc7dd;
+        filter: contrast(110%);
+        filter: brightness(110%);
+        text-shadow:
+        0 0 2px #fff,
+        0 0 5px #fff,
+        0 0 7px #fff,
+        0 0 12px #f09,
+        0 0 25px #f09,
+        0 0 36px #f09,
+        0 0 50px #f09,
+        0 0 70px #f09;
+    }
+.bg-base-100-70 {
+  background-color: rgb(from var(--color-base-100) r g b / 0.7);
+}

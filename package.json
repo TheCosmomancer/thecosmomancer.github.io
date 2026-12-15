@@ -1,0 +1,11 @@
+{
+  "name": "thecosmomancer.github.io",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.6"
+  },
+  "private": true,
+  "trustedDependencies": [
+    "@parcel/watcher"
+  ],
+  "type": "module"
+}
