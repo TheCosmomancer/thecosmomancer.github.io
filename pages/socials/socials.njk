@@ -1,0 +1,15 @@
+{% from "socialsmacro.njk" import socialLink %}
+{% extends "main.njk" %}
+
+{% block title %}
+    Socials | Cosmomancer's
+{% endblock %}
+
+{% block main %}
+    <a href="/" class="not-hover:opacity-40 hover:text-info max-xl:mt-5"><span style="font-family: 'JetBrainsMono';"></span> Homepage</a>
+    <div class="m-4 grid grid-cols-1">
+        {% for social in collections.socials %}
+            {{ socialLink(social) }}
+        {% endfor %}
+    </div>
+{% endblock %}

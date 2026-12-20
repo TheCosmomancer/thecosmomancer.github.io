@@ -1,14 +1,17 @@
 {% extends "main.njk" %}
 
 {% block main %}
-    <h1 class="neon max-sm:text-2xl sm:text-5xl max-xl:mt-8 animate-pulse" style="animation-iteration-count: 1; animation-fill-mode: forwards;">Cosmomancer's</h1>
-    <div class="flex flex-col xl:flex-row items-center">
-        <div class="flex flex-col xl:mr-10 items-center">
-            <button id="mebtn">
-                <img src="/resources/images/me.gif" alt="Cosmomancer" class="rounded-full max-sm:w-44 sm:w-2xs m-8">
+    <div class="flex flex-col items-center gap-2 pt-2">
+        <p class="max-sm:text-xs sm:text-sm tracking-[0.35em] uppercase opacity-70" style="font-family: 'JetBrainsMono';">welcome to</p>
+        <h1 class="neon max-sm:text-3xl sm:text-6xl text-center animate-pulse" style="animation-iteration-count: 1; animation-fill-mode: forwards;">Cosmomancer's</h1>
+    </div>
+    <div class="mt-8 flex flex-col xl:flex-row items-center xl:items-start">
+        <div class="flex flex-col xl:mr-10 items-center -mt-8">
+            <button id="mebtn" class="group">
+                <img src="/resources/images/me.gif" alt="Cosmomancer" class="rounded-full max-sm:w-44 sm:w-56 m-8 border-2 border-secondary/40 shadow-lg transition-transform duration-300 group-hover:scale-105 group-hover:border-secondary">
             </button>
-            <button id="titlebtn">
-                <h1 id="Title" class="max-sm:text-5xl sm:text-7xl" style="font-family: 'MoonFlower';"></h1>
+            <button id="titlebtn" class="hover:opacity-80 transition-opacity">
+                <h1 id="Title" class="max-sm:text-5xl sm:text-6xl" style="font-family: 'MoonFlower';"></h1>
             </button>
         </div>
         <span class="xl:hidden"><br></span>
@@ -16,10 +19,10 @@
             <div class="w-full max-sm:h-34 sm:h-79 aspect-video"></div>
         </div>
         <div class="xl:flex xl:flex-col xl:gap-16 max-xl:grid max-xl:grid-cols-2 max-xl:gap-8 max-sm:text-md sm:text-2xl max-xl:text-center max-sm:mr-3 max-sm:ml-3 max-sm:mb-4 sm:max-xl:mb-3 max-sm:pl-3" id="links">
-            <a href="/me/" style="font-family: 'JetBrainsMono';" class="text-nowrap hover:text-info transition-all"> About Me</a>
-            <a href="/resources/misc/FarbodKhaliliKhoshehmehr.pdf" target="_blank" style="font-family: 'JetBrainsMono';" class="text-nowrap hover:text-info transition-all"> Résumé</a>
-            <a href="/soon/" style="font-family: 'JetBrainsMono';" class="text-nowrap hover:text-info transition-all"> Weblog</span></a>
-            <a href="/socials/" style="font-family: 'JetBrainsMono';" class="text-nowrap hover:text-info transition-all"> Socials</a>
+            <a href="/about/" style="font-family: 'JetBrainsMono';" class="hover:-translate-y-1/12 text-nowrap hover:text-info transition-all"> About Me</a>
+            <a href="/soon/" style="font-family: 'JetBrainsMono';" class="hover:-translate-y-1/12 text-nowrap hover:text-info transition-all"> Weblog</span></a>
+            <a href="/resources/misc/FarbodKhaliliKhoshehmehr.pdf" target="_blank" style="font-family: 'JetBrainsMono';" class="hover:-translate-y-1/12 text-nowrap hover:text-info transition-all"> Résumé</a>
+            <a href="/socials/" style="font-family: 'JetBrainsMono';" class="hover:-translate-y-1/12 text-nowrap hover:text-info transition-all"> Socials</a>
         </div>
     </div>
 {% endblock %}
@@ -52,7 +55,7 @@
             
             document.getElementById('yt').innerHTML = `
                 <iframe
-                    class="w-full max-sm:h-34 sm:h-79 aspect-video"
+                    class="w-full max-sm:h-34 sm:h-79 aspect-video rounded-2xl border border-base-300 shadow-lg"
                     src="https://www.youtube-nocookie.com/embed/9OMDnZWXjn4?si=Reig0QjHnXkP3Dxb"
                     title="YouTube video player"
                     frameborder="0"

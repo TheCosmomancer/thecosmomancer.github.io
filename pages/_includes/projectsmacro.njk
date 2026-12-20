@@ -1,0 +1,11 @@
+{% macro projectCard(project) %}
+  <div data-name="{{ project.data.filterName }}" class="card max-md:w-65 md:w-96 shadow-sm rounded-3xl transition-all hover:-translate-y-1/80 hover:border border-primary group toggle-on-search">
+    <a href="{{ project.data.githubUrl }}">
+      <img src="{{ project.data.image }}" alt="{{ project.data.name }}" class="rounded-t-3xl">
+      <div class="card-body text-justify bg-base-200 rounded-b-3xl">
+        <h2 class="card-title">{{ project.data.name }} <span class="opacity-0 group-hover:opacity-100 group-hover:text-info" style="font-family: 'JetBrainsMono';">󱦴</span></h2>
+        <p>{{ project.data.description }}</p>
+      </div>
+    </a>
+  </div>
+{% endmacro %}

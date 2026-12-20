@@ -1,19 +1,25 @@
 @font-face {
   font-family: "JetBrainsMono";
-  src: url('../fonts/JetBrainsMonoNerdFontPropo-Regular.woff2') format('truetype');
+  src: url('../fonts/JetBrainsMonoNerdFontPropo.woff2') format('truetype');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
     font-family: 'NeonCursive';
-    src: url('../fonts/neon-cursive.woff2') format('truetype');
+    src: url('../fonts/neon-bines.woff2') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: 'MoonFlower';
     src: url('../fonts/Moon-Flower.woff2') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'NunitoSans';
+    src: url('../fonts/NunitoSans.woff2') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
@@ -81,6 +87,3 @@
         0 0 50px #f09,
         0 0 70px #f09;
     }
-.bg-base-100-70 {
-  background-color: rgb(from var(--color-base-100) r g b / 0.7);
-}

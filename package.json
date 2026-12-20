@@ -1,7 +1,14 @@
 {
   "name": "thecosmomancer.github.io",
+  "scripts": {
+    "css": "tailwindcss -i resources/css/input.css -o resources/css/style.css --minify",
+    "build": "bun run css && eleventy",
+    "watch": "eleventy --serve & tailwindcss -i resources/css/input.css -o resources/css/style.css --watch"
+  },
   "dependencies": {
-    "@11ty/eleventy": "^3.1.6"
+    "@11ty/eleventy": "^3.1.6",
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
   },
   "private": true,
   "trustedDependencies": [

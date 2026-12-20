@@ -1,0 +1,96 @@
+{% from "projectsmacro.njk" import projectCard %}
+{% extends "main.njk" %}
+
+{% block title %}
+    About | Cosmomancer's
+{% endblock %}
+
+{% block main %}
+    <a href="/" class="not-hover:opacity-40 hover:text-info max-xl:mt-5"><span style="font-family: 'JetBrainsMono';"></span> Homepage</a>
+    <h2 class="max-sm:text-4xl sm:text-5xl max-xl:text-center" style="font-family: 'JetBrainsMono';"><br>Hello, World!</h2>
+    <div class="max-md:text-lg md:text-xl opacity-85 mr-auto ml-auto max-w-3xl mx-auto max-sm:px-5 sm:max-xl:px-10 max-xl:text-justify" style="font-family: 'NunitoSans';"><br>
+        I'm Farbod (aka Cosmomancer). I'm currently studing computer science. I'm very excited by all things computers and i have been trying out a bunch of different
+        fields; Started with installing and learning NixOS, added some web development on there, even sprinkled in some sever stuff in there and recently
+        I've been busy learning some AI. I really like video game and have played quite a lot of them over the years (although dont have as much time to play nowadays).
+        Also a massive anime enjoyer but it's a newer addition to my hobbies and i haven't seen taht many shows yet. I'm a bit of an audiophile as well; I maintain a
+        fully flac (free lossless audio codec) music library with hand curated covers and metadata and I sometimes even do some lightweight cutting / editting.
+        And that's about what i had to say; Feel free to get in touch and say hi if you want to chat!
+    <br><br></div>
+    <h2 class="text-4xl" style="font-family: 'JetBrainsMono';">My Developer Toolbox</h2>
+    <div class="grid max-sm:grid-cols-2 sm:max-md:grid-cols-4 md:grid-cols-6 gap-8 m-8 mr-auto ml-auto max-w-3xl">
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://python.org/"><img class="w-12 h-12" src="/resources/icons/Python-Dark.svg" alt="Python"><span class="text-xs" style="font-family: 'JetBrainsMono';">Python</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://linux.org/"><img class="w-12 h-12" src="/resources/icons/Linux-Dark.svg" alt="Linux"><span class="text-xs" style="font-family: 'JetBrainsMono';">Linux</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://nixos.org/"><img class="w-12 h-12" src="/resources/icons/Nix-Dark.svg" alt="Nix"><span class="text-xs" style="font-family: 'JetBrainsMono';">Nix</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://djangoproject.com/"><img class="w-12 h-12" src="/resources/icons/Django.svg" alt="Django"><span class="text-xs" style="font-family: 'JetBrainsMono';">Django</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img class="w-12 h-12" src="/resources/icons/HTML.svg" alt="HTML"><span class="text-xs" style="font-family: 'JetBrainsMono';">HTML</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img class="w-12 h-12" src="/resources/icons/CSS.svg" alt="CSS"><span class="text-xs" style="font-family: 'JetBrainsMono';">CSS</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://tailwindcss.com/"><img class="w-12 h-12" src="/resources/icons/TailwindCSS-Dark.svg" alt="TailwindCSS"><span class="text-xs" style="font-family: 'JetBrainsMono';">TailwindCSS</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img class="w-12 h-12" src="/resources/icons/JavaScript.svg" alt="JavaScript"><span class="text-xs" style="font-family: 'JetBrainsMono';">JavaScript</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://sqlite.org/"><img class="w-12 h-12" src="/resources/icons/SQLite.svg" alt="SQLite"><span class="text-xs" style="font-family: 'JetBrainsMono';">SQLite</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://rust-lang.org/"><img class="w-12 h-12" src="/resources/icons/Rust.svg" alt="Rust"><span class="text-xs" style="font-family: 'JetBrainsMono';">Rust</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://isocpp.org/"><img class="w-12 h-12" src="/resources/icons/CPP.svg" alt="CPP"><span class="text-xs" style="font-family: 'JetBrainsMono';">CPP</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://gnu.org/software/bash/"><img class="w-12 h-12" src="/resources/icons/Bash-Dark.svg" alt="Bash"><span class="text-xs" style="font-family: 'JetBrainsMono';">Bash</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://docker.com/"><img class="w-12 h-12" src="/resources/icons/Docker.svg" alt="Docker"><span class="text-xs" style="font-family: 'JetBrainsMono';">Docker</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://nginx.org/"><img class="w-12 h-12" src="/resources/icons/Nginx.svg" alt="Nginx"><span class="text-xs" style="font-family: 'JetBrainsMono';">Nginx</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://git-scm.com/"><img class="w-12 h-12" src="/resources/icons/Git.svg" alt="Git"><span class="text-xs" style="font-family: 'JetBrainsMono';">Git</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://github.com/"><img class="w-12 h-12" src="/resources/icons/Github-Dark.svg" alt="Github"><span class="text-xs" style="font-family: 'JetBrainsMono';">Github</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://latex-project.org/"><img class="w-12 h-12" src="/resources/icons/LaTeX-Dark.svg" alt="LaTeX"><span class="text-xs" style="font-family: 'JetBrainsMono';">LaTeX</span></a>
+        <a class="flex flex-col items-center gap-2 px-3 py-2 not-hover:text-base-content hover:text-base-content/80 border border-solid border-transparent rounded-2xl bg-base-200/35 transition-all decoration-0 hover:-translate-y-1/12 hover:border-primary" target="_blank" href="https://vscodium.com/"><img class="w-12 h-12" src="/resources/icons/VSCodium-Dark.svg" alt="VSCodium"><span class="text-xs" style="font-family: 'JetBrainsMono';">VSCodium</span></a>
+    </div>
+    <h2 class="text-4xl max-sm:hidden" style="font-family: 'JetBrainsMono';">My Daily Driver</h2>
+    <img src="/resources/images/fetch.svg" alt="fetch" class="max-md:w-xl md:w-3xl self-center m-8 max-sm:hidden">
+    <h2 class="text-4xl" style="font-family: 'JetBrainsMono';">My Projects</h2>
+    <input type="search" class="border border-primary rounded-lg py-1.5 px-3 mt-5 w-dvw max-sm:max-w-3xs sm:max-md:max-w-lg md:max-w-3xl self-center" id="searchbar" placeholder="Filter Projects...">
+    <div class="grid max-sm:grid-cols-1 sm:grid-cols-2 gap-8 m-8 mr-auto ml-auto max-w-3xl">
+        {% for project in collections.projects %}
+            {{ projectCard(project) }}
+        {% endfor %}
+    </div>
+{% endblock %}
+
+{% block script %}
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const searchItems = document.querySelectorAll('.toggle-on-search');
+            const searchInput = document.querySelector('#searchbar');
+            const PARAM = 'projects';
+
+            function filter(rawq) {
+                const q = String(rawq ?? '').trim().toLowerCase();
+                searchItems.forEach((element) => {
+                element.style.display = element.dataset.name.toLowerCase().includes(q) ? '' : 'none';
+                });
+            }
+
+            function update(q) {
+                const url = new URL(location.href);
+                q = q.trim();
+
+                if (q) url.searchParams.set(PARAM, q);
+                else url.searchParams.delete(PARAM);
+
+                if (url.href === location.href) return;
+
+                const state = { [PARAM]: q };
+                history.replaceState(state, '', url);
+            }
+
+            function urlLoad() {
+                const q = new URLSearchParams(location.search).get(PARAM) ?? '';
+                searchInput.value = q;
+                filter(q);
+            }
+
+            urlLoad();
+
+            let t;
+            searchInput.addEventListener('input', (event) => {
+            clearTimeout(t);
+            t = setTimeout(() => {
+                filter(event.target.value);
+                update(event.target.value);
+            }, 150);
+            });
+        });
+    </script>
+{% endblock %}
